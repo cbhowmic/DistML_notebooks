@@ -1,0 +1,14 @@
+name: DML_env
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.8
+  - pip
+  - pip:
+    - torch
+    - torchvision
+    - matplotlib
+    - pandas
+    - numpy
+    - networkx
